@@ -180,8 +180,34 @@ const members = [
         branch: "التصوير والمونتاج",
         image: "images/members/hanane.jpg",
         skills: []
+    } ,
+    {
+        id: 16,
+        name: "Kechout kheireddine   ",
+        specialty: "Clinical psychology ",
+        branch: "التصوير والتنظيم",
+        image: "images/members/Kechout.jpg",
+        skills: []
+    },
+    {
+        id: 17,
+        name: "Mohamed Djedid  ",
+        specialty: "STAPS ",
+        branch: "التصوير والمونتاج ",
+        image: "images/members/Djedid.jpg",
+        skills: []
+    },
+    {
+        id: 18,
+        name: "Bouafia nour  ",
+        specialty: "ENGLISH ",
+        branch: "التصوير والمونتاج ",
+        image: "images/members/nour.jpg",
+        skills: []
     }  
 ];
+    
+
 const emptyMembers = Array.from({ length: 17 }, (_, index) => ({
     id: index + 11,
     empty: true

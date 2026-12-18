@@ -154,7 +154,7 @@ const members = [
         name: "Karima Zouati ",
         specialty: "English",
         branch: "التصوير والمونتاج",
-        image: "images/members/karima.jpg",
+        image: "images/members/Zouati.jpg",
         skills: []
     }, 
     {

@@ -582,3 +582,67 @@ document.addEventListener("keydown", function (event) {
         }
     }
 });
+
+/* =====================================
+   MCC - CLUB EVALUATION FORM
+===================================== */
+
+const evaluationForm = document.getElementById("evaluation-form");
+const evaluationMessage = document.getElementById("evaluation-message");
+const evaluationSubmit = document.getElementById("evaluation-submit");
+
+if (evaluationForm) {
+
+    evaluationForm.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        evaluationMessage.textContent = "";
+        evaluationSubmit.disabled = true;
+        evaluationSubmit.textContent = "جارٍ إرسال التقييم...";
+
+        const formData = new FormData(evaluationForm);
+
+        const evaluation = {
+            name: formData.get("name").trim(),
+            evaluator_role: formData.get("role"),
+            rating: Number(formData.get("rating")),
+            opinion: formData.get("opinion").trim(),
+            activities: formData.get("activities").trim(),
+            strengths: formData.get("strengths").trim(),
+            improvements: formData.get("improvements").trim(),
+            future_activities: formData.get("future_activities").trim(),
+            message: formData.get("message").trim()
+        };
+
+        try {
+
+            const { error } = await supabaseClient
+                .from("mcc_evaluations")
+                .insert([evaluation]);
+
+            if (error) throw error;
+
+            evaluationMessage.textContent =
+                "شكراً لك! تم إرسال تقييمك بنجاح 💙";
+
+            evaluationMessage.style.color = "#9BD6B0";
+            evaluationForm.reset();
+
+        } catch (error) {
+
+            console.error("Evaluation error:", error);
+
+            evaluationMessage.textContent =
+                "تعذر إرسال التقييم. يرجى المحاولة مرة أخرى.";
+
+            evaluationMessage.style.color = "#F2A0A0";
+
+        } finally {
+
+            evaluationSubmit.disabled = false;
+            evaluationSubmit.textContent = "إرسال التقييم ✦";
+
+        }
+    });
+}

@@ -50,7 +50,9 @@
                 <a href="#join" class="nav-link">
                     <span>♙</span> انضم إلينا
                 </a>
-
+<a href="#evaluation" class="nav-link">
+    <span>☆</span> تقييم النادي
+</a>
                 <a href="#gallery" class="nav-link">
                     <span>▧</span> معرض الصور
                 </a>
@@ -642,96 +644,6 @@
                         role="status"></p>
 
                 </form>
-
-<!-- MCC CLUB EVALUATION -->
-
-<section class="evaluation section" id="evaluation">
-    <div class="container">
-
-        <h2 class="section-title">تقييم نادي MCC</h2>
-
-        <p class="section-description">
-            رأيك يهمنا! شاركنا تجربتك وانطباعك عن النادي
-            وساعدنا على التطور وتقديم الأفضل.
-        </p>
-
-        <form id="evaluation-form">
-
-            <div class="form-group">
-                <label for="evaluator-name">
-                    الاسم واللقب
-                </label>
-                <input type="text" id="evaluator-name"
-                    name="name" placeholder="أدخل اسمك" required>
-            </div>
-
-            <div class="form-group">
-                <label for="rating">
-                    كيف تقيّم تجربتك مع نادي MCC؟
-                </label>
-                <select id="rating" name="rating" required>
-                    <option value="">اختر تقييمك</option>
-                    <option value="ممتاز">ممتاز ⭐⭐⭐⭐⭐</option>
-                    <option value="جيد جدا">جيد جدا ⭐⭐⭐⭐</option>
-                    <option value="جيد">جيد ⭐⭐⭐</option>
-                    <option value="متوسط">متوسط ⭐⭐</option>
-                    <option value="ضعيف">ضعيف ⭐</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="opinion">
-                    ما رأيك في نادي الإعلام والاتصال MCC؟
-                </label>
-                <textarea id="opinion" name="opinion"
-                    rows="4" placeholder="شاركنا رأيك حول النادي..."
-                    required></textarea>
-            </div>
-
-            <div class="form-group">
-                <label for="activities">
-                    ما رأيك في أنشطة وفعاليات النادي؟
-                </label>
-                <textarea id="activities" name="activities"
-                    rows="4" placeholder="ما الذي أعجبك في الأنشطة؟"
-                    required></textarea>
-            </div>
-
-            <div class="form-group">
-                <label for="strengths">
-                    ما أكثر شيء أعجبك في النادي؟
-                </label>
-                <textarea id="strengths" name="strengths"
-                    rows="4" placeholder="اذكر الأشياء التي تميز النادي..."
-                    required></textarea>
-            </div>
-
-            <div class="form-group">
-                <label for="improvements">
-                    ما اقتراحاتك لتطوير النادي وتحسين أدائه؟
-                </label>
-                <textarea id="improvements" name="improvements"
-                    rows="4" placeholder="نرحب بجميع اقتراحاتك..."
-                    required></textarea>
-            </div>
-
-            <div class="form-group">
-                <label for="message">
-                    هل لديك رسالة أو كلمة تحب توجيهها لأعضاء النادي؟
-                </label>
-                <textarea id="message" name="message"
-                    rows="4" placeholder="رسالتك لنا..."
-                    ></textarea>
-            </div>
-
-            <button type="submit" class="submit-btn">
-                إرسال التقييم
-            </button>
-
-        </form>
-    </div>
-</section>
-
                 <p class="join-thanks">
                     شكراً لاهتمامك بالانضمام إلى عائلتنا الإعلامية.
                     نبحث عن الشغف والإبداع والالتزام، فالخبرة يمكن اكتسابها，
@@ -740,6 +652,181 @@
 
             </div>
         </section>
+
+<!-- ================= MCC EVALUATION ================= -->
+
+<section class="evaluation section" id="evaluation">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">Your Opinion Matters</span>
+
+            <h2>شاركنا رأيك في نادي MCC</h2>
+
+            <p>
+                رأيك يصنع الفرق! نؤمن بأن كل تجربة تستحق أن تُسمع،
+                وكل اقتراح يمكن أن يكون بداية لتطوير جديد.
+            </p>
+        </div>
+
+        <div class="evaluation-card">
+
+            <div class="evaluation-header">
+                <div class="evaluation-icon">✦</div>
+
+                <h3>استمارة تقييم النادي</h3>
+
+                <p>
+                    نرحب بآرائكم وملاحظاتكم بكل اهتمام.
+                    ساعدونا لنكون أفضل.
+                </p>
+            </div>
+
+            <form id="evaluation-form" class="evaluation-form">
+
+                <div class="evaluation-grid">
+
+                    <div class="form-group">
+                        <label for="evaluator-name">
+                            الاسم واللقب
+                        </label>
+                        <input
+                            type="text"
+                            id="evaluator-name"
+                            name="name"
+                            placeholder="أدخل اسمك"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="evaluator-role">
+                            صفتك
+                        </label>
+                        <select id="evaluator-role"
+                                name="role" required>
+                            <option value="">اختر صفتك</option>
+                            <option value="عضو في النادي">عضو في النادي</option>
+                            <option value="طالب">طالب</option>
+                            <option value="زائر">زائر</option>
+                            <option value="أخرى">أخرى</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="rating">
+                        كيف تقيّم تجربتك مع نادي MCC؟
+                    </label>
+
+                    <select id="rating" name="rating" required>
+                        <option value="">اختر تقييمك</option>
+                        <option value="5">ممتاز - ⭐⭐⭐⭐⭐</option>
+                        <option value="4">جيد جداً - ⭐⭐⭐⭐</option>
+                        <option value="3">جيد - ⭐⭐⭐</option>
+                        <option value="2">متوسط - ⭐⭐</option>
+                        <option value="1">ضعيف - ⭐</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="opinion">
+                        ما رأيك بشكل عام في نادي الإعلام والاتصال؟
+                    </label>
+                    <textarea
+                        id="opinion"
+                        name="opinion"
+                        rows="4"
+                        placeholder="شاركنا انطباعك عن النادي..."
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="activities">
+                        كيف تقيّم أنشطة وفعاليات النادي؟
+                    </label>
+                    <textarea
+                        id="activities"
+                        name="activities"
+                        rows="4"
+                        placeholder="ما رأيك في الورشات والفعاليات والتغطيات الإعلامية؟"
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="strengths">
+                        ما أكثر شيء أعجبك في النادي؟
+                    </label>
+                    <textarea
+                        id="strengths"
+                        name="strengths"
+                        rows="4"
+                        placeholder="ما الذي يميز MCC في نظرك؟"
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="improvements">
+                        ما الذي تقترح تحسينه أو تطويره؟
+                    </label>
+                    <textarea
+                        id="improvements"
+                        name="improvements"
+                        rows="4"
+                        placeholder="نحن منفتحون على جميع اقتراحاتكم..."
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="future-activities">
+                        ما الأنشطة الجديدة التي تتمنى رؤيتها في النادي؟
+                    </label>
+                    <textarea
+                        id="future-activities"
+                        name="future_activities"
+                        rows="4"
+                        placeholder="اقترح علينا فكرة أو نشاطاً جديداً..."
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">
+                        رسالة أخيرة لأعضاء نادي MCC (اختياري)
+                    </label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="3"
+                        placeholder="اترك لنا كلمة جميلة..."
+                    ></textarea>
+                </div>
+
+                <button type="submit"
+                        id="evaluation-submit"
+                        class="button primary-button evaluation-submit">
+                    إرسال التقييم ✦
+                </button>
+
+                <p id="evaluation-message"
+                   class="evaluation-message"
+                   role="status"></p>
+
+            </form>
+
+        </div>
+
+        <p class="evaluation-footer-text">
+            شكراً لكونك جزءاً من رحلتنا الإبداعية 💙
+            <br>
+            MCC — Create . Connect . Inspire
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= END EVALUATION ================= -->
 
         <!-- ================= FOOTER ================= -->
 

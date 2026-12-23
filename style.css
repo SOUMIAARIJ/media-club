@@ -2261,3 +2261,169 @@ img {
         right: 18px;
     }
 }
+
+/* =====================================
+   MCC EVALUATION SECTION
+===================================== */
+
+.evaluation {
+    position: relative;
+    padding: 90px 20px;
+    background: linear-gradient(
+        135deg,
+        #111126,
+        #19152f,
+        #20203d
+    );
+}
+
+.evaluation .section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.evaluation .section-heading h2 {
+    color: #ffffff;
+    margin: 15px 0;
+}
+
+.evaluation .section-heading p {
+    color: #c4bfd5;
+    line-height: 1.9;
+}
+
+.evaluation-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    background: rgba(255,255,255,0.045);
+    border: 1px solid rgba(190,150,255,0.2);
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.2);
+}
+
+.evaluation-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.evaluation-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: rgba(185,145,255,0.15);
+    color: #d6aaff;
+    font-size: 30px;
+}
+
+.evaluation-header h3 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.evaluation-header p {
+    color: #bbb5ce;
+    line-height: 1.8;
+}
+
+.evaluation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.evaluation-form .form-group {
+    margin-bottom: 23px;
+}
+
+.evaluation-form label {
+    display: block;
+    color: #e6dfff;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.evaluation-form input,
+.evaluation-form select,
+.evaluation-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgba(200,170,255,0.2);
+    border-radius: 12px;
+    background: rgba(255,255,255,0.06);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.evaluation-form input:focus,
+.evaluation-form select:focus,
+.evaluation-form textarea:focus {
+    border-color: #bd91f5;
+    box-shadow: 0 0 0 3px rgba(189,145,245,0.12);
+}
+
+.evaluation-form input::placeholder,
+.evaluation-form textarea::placeholder {
+    color: #aaa3bd;
+}
+
+.evaluation-form select option {
+    background: #201a38;
+    color: #ffffff;
+}
+
+.evaluation-form textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.evaluation-submit {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+.evaluation-message {
+    text-align: center;
+    margin-top: 18px;
+    color: #a8e6c1;
+}
+
+.evaluation-footer-text {
+    text-align: center;
+    color: #c8bddc;
+    margin-top: 35px;
+    line-height: 2;
+}
+
+@media (max-width: 650px) {
+
+    .evaluation {
+        padding: 60px 15px;
+    }
+
+    .evaluation-card {
+        padding: 22px 16px;
+    }
+
+    .evaluation-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .evaluation-header h3 {
+        font-size: 21px;
+    }
+}

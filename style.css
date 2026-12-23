@@ -474,6 +474,7 @@ img {
 }
 
 
+
 /* =====================================
    SECTION HEADINGS
 ===================================== */
@@ -485,19 +486,19 @@ img {
 
 .section-label {
     display: inline-block;
-    color: #bd8aff;
+    color: var(--pink);
     font-size: 14px;
     font-weight: 800;
 }
 
 .section-heading h2 {
-    color: white;
+    color: var(--white);
     font-size: clamp(26px, 3vw, 38px);
     margin: 8px 0;
 }
 
 .section-heading p {
-    color: #bdb1cf;
+    color: var(--gray);
     font-size: 14px;
 }
 
@@ -2426,4 +2427,142 @@ img {
     .evaluation-header h3 {
         font-size: 21px;
     }
+}
+
+
+
+/* =====================================
+   MCC - SUPERVISOR SECTION
+===================================== */
+
+.supervisor {
+    position: relative;
+    overflow: hidden;
+}
+
+.supervisor-card {
+    max-width: 900px;
+    margin: 45px auto 0;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    text-align: center;
+
+    background: var(--background-light);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+
+    transition: 0.35s ease;
+}
+
+.supervisor-card:hover {
+    border-color: var(--purple);
+    transform: translateY(-4px);
+    box-shadow: 0 15px 40px rgba(155, 136, 184, 0.08);
+}
+
+/* صورة الأستاذ */
+
+.supervisor-image {
+    width: 210px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 2px solid var(--purple);
+    box-shadow: 0 8px 25px rgba(155, 136, 184, 0.15);
+}
+
+.supervisor-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+
+.supervisor-card:hover .supervisor-image img {
+    transform: scale(1.04);
+}
+
+/* معلومات الأستاذ */
+
+.supervisor-info {
+    width: 100%;
+}
+
+.supervisor-info h3 {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+.supervisor-role {
+    display: inline-block;
+    color: var(--pink);
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* النبذة التعريفية */
+
+.supervisor-details {
+    width: 100%;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    text-align: right;
+}
+
+.supervisor-details p {
+    color: var(--gray);
+    font-size: 15px;
+    line-height: 2.3;
+    text-align: justify;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .supervisor-card {
+        padding: 25px 18px;
+        margin-top: 30px;
+    }
+
+    .supervisor-image {
+        width: 175px;
+        height: 210px;
+    }
+
+    .supervisor-info h3 {
+        font-size: 22px;
+    }
+
+    .supervisor-role {
+        font-size: 13px;
+    }
+
+    .supervisor-details p {
+        font-size: 14px;
+        line-height: 2.1;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .supervisor-card {
+        padding: 20px 14px;
+        border-radius: 18px;
+    }
+
+    .supervisor-image {
+        width: 155px;
+        height: 190px;
+    }
+
 }

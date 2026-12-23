@@ -444,10 +444,12 @@ const SUPABASE_URL = "https://vxabvfrdajpyoyyufgjo.supabase.co";
 
 const SUPABASE_KEY = "sb_publishable_OIjBskXxjMDmyIyW0Tkyaw_yAReiiyd";
 
-const supabaseClient = window.supabase.createClient(
-    SUPABASE_URL,
-    SUPABASE_KEY
-);
+const supabaseClient = window.supabase?.createClient
+    ? window.supabase.createClient(
+        SUPABASE_URL,
+        SUPABASE_KEY
+    )
+    : null;
 
 const joinForm = document.getElementById("join-form");
 const joinMessage = document.getElementById("join-message");

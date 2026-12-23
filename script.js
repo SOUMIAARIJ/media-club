@@ -618,16 +618,36 @@ if (evaluationForm) {
         try {
 
             const { error } = await supabaseClient
-                .from("mcc_evaluations")
-                .insert([evaluation]);
+    .from("mcc_evaluations")
+    .insert([evaluation]);
 
-            if (error) throw error;
+if (error) throw error;
 
-            evaluationMessage.textContent =
-                "شكراً لك! تم إرسال تقييمك بنجاح 💙";
+// Send evaluation email
+const { error: emailError } =
+    await supabaseClient.functions.invoke(
+        "send-evaluation-email",
+        {
+            body: { evaluation }
+        }
+    );
 
-            evaluationMessage.style.color = "#9BD6B0";
-            evaluationForm.reset();
+if (emailError) {
+    console.error("Evaluation email error:", emailError);
+
+    evaluationMessage.textContent =
+        "تم حفظ تقييمك، لكن تعذر إرسال إشعار البريد.";
+
+    evaluationMessage.style.color = "#F2A0A0";
+
+} else {
+    evaluationMessage.textContent =
+        "شكراً لك! تم إرسال تقييمك بنجاح 💙";
+
+    evaluationMessage.style.color = "#9BD6B0";
+}
+
+evaluationForm.reset();
 
         } catch (error) {
 

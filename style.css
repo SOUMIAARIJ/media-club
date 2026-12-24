@@ -2760,24 +2760,20 @@ img {
     text-shadow: none;
 }
 
-/* الخط أسفل الرابط */
-.nav-links .nav-link::after {
-    background: #b8a3d8;
-    box-shadow: 0 0 4px rgba(184, 163, 216, 0.25);
-    height: 2px;
-}
-/* رابط الرئيسية عند تفعيل الصفحة */
-.nav-links .nav-link.active[href$="index.html"],
-.nav-links .nav-link.active[href$="index.html"]:hover,
-.nav-links .nav-link.active[href$="index.html"]:active {
-    background: #b8aed2;
-    color: #211b30;
-    text-shadow: none;
-    box-shadow: none;
-    font-weight: 800;
+/* الصفحة الرئيسية: نص واضح دون إضاءة */
+.header .nav-links a.nav-link.active,
+.header .nav-links a.nav-link.active:hover,
+.header .nav-links a.nav-link.active:focus {
+    background: #b8aed2 !important;
+    color: #211b30 !important;
+    -webkit-text-fill-color: #211b30 !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+    font-weight: 700 !important;
 }
 
-/* إلغاء الخط المضيء أسفل الرئيسية */
-.nav-links .nav-link.active[href$="index.html"]::after {
-    display: none;
+.header .nav-links a.nav-link.active::after {
+    display: none !important;
 }

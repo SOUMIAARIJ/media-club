@@ -1,15 +1,19 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>معرض الصور والفيديوهات | MCC</title>
+    <meta name="description"
+          content="معرض صور وفيديوهات أنشطة وفعاليات نادي الإعلام والاتصال MCC.">
 
     <link rel="stylesheet" href="../style.css">
 
     <style>
+        /* ================= GALLERY PAGE ================= */
+
         .gallery-page {
             max-width: 1200px;
             margin: auto;
@@ -40,6 +44,8 @@
             border-right: 4px solid #bd8cff;
         }
 
+        /* ================= PHOTO GALLERY ================= */
+
         .gallery-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -50,21 +56,24 @@
             height: 230px;
             overflow: hidden;
             border-radius: 16px;
-            background: rgba(255,255,255,0.06);
+            background: rgba(255, 255, 255, 0.06);
             cursor: pointer;
-            border: 1px solid rgba(255,255,255,0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         .gallery-item img {
             width: 100%;
             height: 100%;
             object-fit: cover;
+            display: block;
             transition: transform 0.4s ease;
         }
 
         .gallery-item:hover img {
             transform: scale(1.07);
         }
+
+        /* ================= VIDEO GALLERY ================= */
 
         .video-grid {
             display: grid;
@@ -75,8 +84,8 @@
         .video-item {
             padding: 12px;
             border-radius: 16px;
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         .video-item video {
@@ -91,12 +100,14 @@
             text-align: center;
         }
 
+        /* ================= IMAGE LIGHTBOX ================= */
+
         .lightbox {
             display: none;
             position: fixed;
             inset: 0;
             z-index: 9999;
-            background: rgba(0,0,0,0.92);
+            background: rgba(0, 0, 0, 0.92);
             align-items: center;
             justify-content: center;
             padding: 20px;
@@ -124,6 +135,8 @@
             cursor: pointer;
         }
 
+        /* ================= MOBILE ================= */
+
         @media (max-width: 600px) {
             .gallery-item {
                 height: 190px;
@@ -133,105 +146,57 @@
                 padding: 40px 15px;
             }
         }
-        /* تنسيق رأس صفحة المعرض */
-.main-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 15px 5%;
-    direction: rtl;
-    background: #10131D;
-    box-sizing: border-box;
-}
-
-.main-header .logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-    color: white;
-    font-weight: 800;
-    font-size: 20px;
-    flex-shrink: 0;
-}
-
-.main-header .logo img {
-    width: 50px;
-    height: 50px;
-    max-width: 50px;
-    object-fit: contain;
-    display: block;
-}
-
-.main-header nav {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 18px;
-}
-
-.main-header nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: 600;
-    white-space: nowrap;
-    transition: color 0.3s ease;
-}
-
-.main-header nav a:hover {
-    color: #bd8cff;
-}
-
-@media (max-width: 900px) {
-    .main-header {
-        justify-content: center;
-    }
-
-    .main-header nav {
-        gap: 12px;
-    }
-}
     </style>
 </head>
 
 <body>
 
-  <body>
+    <!-- ================= HEADER ================= -->
 
-    <!-- رأس الصفحة -->
-    <header class="main-header">
+    <header class="header">
+        <div class="navbar">
 
-        <a href="../index.html" class="logo">
-            <img src="../images/logo.webp" alt="شعار MCC">
-            <span>MCC</span>
-        </a>
+            <a href="../index.html" class="university">
+                <span class="university-icon">◆</span>
+                <span>المركز الجامعي لولاية البيض</span>
+            </a>
 
-        <nav>
-            <a href="../index.html">الرئيسية</a>
-            <a href="events.html">الفعاليات</a>
-            <a href="team.html">الفريق</a>
-            <a href="honorary-professor.html">الأستاذ المشرف</a>
-            <a href="gallery.html">المعرض</a>
-            <a href="join.html">انضم إلينا</a>
-        </nav>
+            <a href="../index.html" class="brand">
+                <img src="../images/logo.webp" alt="MCC Logo">
+            </a>
 
+            <nav class="nav-links" id="nav-links">
+                <a href="../index.html" class="nav-link">الرئيسية</a>
+                <a href="events.html" class="nav-link">الفعاليات</a>
+                <a href="team.html" class="nav-link">فريق النادي</a>
+                <a href="honorary-professor.html" class="nav-link">الأستاذ المشرف</a>
+                <a href="gallery.html" class="nav-link active">معرض الصور والفيديوهات</a>
+                <a href="join.html" class="nav-link">انضم إلينا</a>
+            </nav>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="فتح القائمة" aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
     </header>
+
+    <!-- ================= GALLERY CONTENT ================= -->
 
     <main class="gallery-page">
 
         <div class="gallery-heading">
             <h1>معرض الصور والفيديوهات</h1>
+
             <p>
                 لحظات وذكريات توثق أنشطة وفعاليات نادي الإعلام والاتصال MCC،
                 وتجمع أجمل محطات تجربتنا الجامعية.
             </p>
         </div>
 
-        <!-- معرض الصور -->
+        <!-- ================= PHOTO GALLERY ================= -->
+
         <section class="gallery-section">
 
             <h2>معرض الصور</h2>
@@ -276,7 +241,8 @@
             </div>
         </section>
 
-        <!-- معرض الفيديوهات -->
+        <!-- ================= VIDEO GALLERY ================= -->
+
         <section class="gallery-section">
 
             <h2>معرض الفيديوهات</h2>
@@ -330,15 +296,43 @@
 
     </main>
 
-    <!-- عرض الصورة عند الضغط عليها -->
+    <!-- ================= IMAGE LIGHTBOX ================= -->
+
     <div class="lightbox" id="image-lightbox">
-        <button class="lightbox-close" id="lightbox-close" aria-label="إغلاق">×</button>
-        <img src="" alt="عرض الصورة" id="lightbox-image">
+
+        <button class="lightbox-close" id="lightbox-close"
+                aria-label="إغلاق الصورة">
+            ×
+        </button>
+
+        <img id="lightbox-image" alt="عرض الصورة">
+
     </div>
 
-    <footer>
-        <p>© MCC - Media & Communication Club</p>
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <img src="../images/logo.webp" alt="شعار النادي">
+
+                <div>
+                    <h3>نادي الإعلام والاتصال MCC</h3>
+                    <p>جامعة نور البشير – البيض</p>
+                </div>
+            </div>
+
+            <p class="footer-slogan">Create . Connect . Inspire</p>
+
+            <p class="copyright">
+                جميع الحقوق محفوظة © MCC
+            </p>
+
+        </div>
     </footer>
+
+    <!-- ================= GALLERY SCRIPT ================= -->
 
     <script>
         const galleryImages = document.querySelectorAll(".gallery-item img");
@@ -353,25 +347,29 @@
             });
         });
 
-        closeButton.addEventListener("click", function() {
+        function closeLightbox() {
             lightbox.classList.remove("active");
-            lightboxImage.src = "";
-        });
+            lightboxImage.removeAttribute("src");
+        }
+
+        closeButton.addEventListener("click", closeLightbox);
 
         lightbox.addEventListener("click", function(event) {
             if (event.target === lightbox) {
-                lightbox.classList.remove("active");
-                lightboxImage.src = "";
+                closeLightbox();
             }
         });
 
         document.addEventListener("keydown", function(event) {
             if (event.key === "Escape") {
-                lightbox.classList.remove("active");
-                lightboxImage.src = "";
+                closeLightbox();
             }
         });
     </script>
+
+    <!-- ================= MAIN SCRIPT ================= -->
+
+    <script src="../script.js"></script>
 
 </body>
 </html>

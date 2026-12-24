@@ -2734,3 +2734,21 @@ img {
 .nav-links .nav-link.active::after {
     width: 100%;
 }
+/* زر العودة إلى الرئيسية */
+.inner-header .back-home {
+    transition: background-color 0.25s ease,
+                color 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+
+/* عند مرور الفأرة أو الضغط */
+.inner-header .back-home:hover,
+.inner-header .back-home:active,
+.inner-header .back-home:focus-visible {
+    background-color: #bd8aff;
+    border-color: #bd8aff;
+    color: #131620;
+    box-shadow: 0 0 12px rgba(189, 138, 255, 0.7),
+                0 0 24px rgba(189, 138, 255, 0.4);
+}

@@ -2566,3 +2566,107 @@ img {
     }
 
 }
+/* =====================================
+   PROFESSOR / CLUB SUPERVISOR
+===================================== */
+
+.professor-section {
+    padding: 70px 20px;
+    direction: rtl;
+}
+
+.professor-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.professor-heading h1 {
+    color: #ffffff;
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 800;
+}
+
+.professor-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 35px;
+
+    background: #1b2030;
+    border: 1px solid rgba(189, 138, 255, 0.2);
+    border-radius: 22px;
+}
+
+.professor-image {
+    width: 150px;
+    height: 180px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 2px solid #9b88b8;
+}
+
+.professor-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.professor-info {
+    flex: 1;
+    min-width: 0;
+    text-align: right;
+}
+
+.professor-info h2 {
+    color: #bd8aff;
+    font-size: 27px;
+    font-weight: 800;
+    margin: 0 0 18px;
+}
+
+.professor-info p {
+    color: #e2e0eb;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 2.1;
+    margin: 0 0 15px;
+}
+
+.professor-info p:last-child {
+    margin-bottom: 0;
+}
+
+/* الهواتف والأجهزة الصغيرة */
+@media (max-width: 650px) {
+
+    .professor-section {
+        padding: 40px 15px;
+    }
+
+    .professor-card {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 22px;
+    }
+
+    .professor-image {
+        width: 120px;
+        height: 145px;
+    }
+
+    .professor-info h2 {
+        text-align: center;
+        font-size: 23px;
+    }
+
+    .professor-info p {
+        font-size: 15px;
+    }
+}

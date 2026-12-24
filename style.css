@@ -2694,3 +2694,43 @@ img {
     display: block;
     flex-shrink: 0;
 }
+/* ===== تأثير الإضاءة في قائمة الصفحة الرئيسية ===== */
+
+.nav-links .nav-link {
+    position: relative;
+    transition: color 0.3s ease,
+                text-shadow 0.3s ease;
+}
+
+/* عند مرور الفأرة */
+.nav-links .nav-link:hover,
+
+/* عند الضغط */
+.nav-links .nav-link:active,
+
+/* الرابط النشط */
+.nav-links .nav-link.active {
+    color: #bd8aff;
+    text-shadow:
+        0 0 8px rgba(189, 138, 255, 0.8),
+        0 0 18px rgba(189, 138, 255, 0.5);
+}
+
+/* الخط أسفل الرابط */
+.nav-links .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    right: 0;
+    width: 0;
+    height: 2px;
+    border-radius: 10px;
+    background: #bd8aff;
+    box-shadow: 0 0 10px #bd8aff;
+    transition: width 0.3s ease;
+}
+
+.nav-links .nav-link:hover::after,
+.nav-links .nav-link.active::after {
+    width: 100%;
+}

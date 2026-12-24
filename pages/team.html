@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCC | أعضاء النادي</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="navbar">
+        <a href="../index.html" class="university">
+            ◆ المركز الجامعي لولاية البيض
+        </a>
+
+        <a href="../index.html" class="brand">
+            <img src="../images/logo.webp" alt="MCC">
+        </a>
+
+        <a href="../index.html" class="button outline-button">
+            العودة إلى الرئيسية ←
+        </a>
+    </div>
+</header>
+
+<main>
+    <section class="team section">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">Our Team</span>
+                <h2>تعرف على أعضاء النادي</h2>
+                <p>وراء كل فكرة مبدعة فريق يصنع الفرق.</p>
+            </div>
+
+            <div class="team-grid" id="team-grid"></div>
+
+            <div class="member-modal" id="member-modal"
+                 role="dialog" aria-modal="true">
+
+                <div class="modal-content">
+                    <button class="modal-close" id="modal-close">×</button>
+
+                    <p class="modal-position" id="modal-position"></p>
+                    <div class="modal-avatar" id="modal-avatar"></div>
+                    <h2 id="modal-name"></h2>
+
+                    <div class="modal-details">
+                        <p id="modal-specialty"></p>
+                        <p id="modal-branch"></p>
+                    </div>
+
+                    <div class="modal-divider"></div>
+
+                    <section class="profile-section">
+                        <h3>المهارات</h3>
+                        <ul class="modal-skills" id="modal-skills"></ul>
+                    </section>
+
+                    <section id="modal-achievements"
+                             class="modal-achievements"
+                             style="display:none">
+
+                        <div class="modal-divider"></div>
+                        <h3>الإنجازات والتجارب</h3>
+                        <div id="modal-achievements-list"></div>
+
+                        <h3>مجالات الخبرة</h3>
+                        <p id="modal-experience-areas"></p>
+                    </section>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© MCC - Media & Communication Club</p>
+</footer>
+
+<script src="../script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقييم نادي MCC</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="navbar">
+
+            <a href="../index.html" class="university">
+                <span class="university-icon">◆</span>
+                <span>المركز الجامعي لولاية البيض</span>
+            </a>
+
+            <a href="../index.html" class="brand">
+                <img src="../images/logo.webp" alt="MCC Logo">
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="../index.html" class="nav-link">الرئيسية</a>
+                <a href="events.html" class="nav-link">الفعاليات</a>
+                <a href="team.html" class="nav-link">فريق النادي</a>
+                <a href="honorary-professor.html" class="nav-link">الأستاذ المشرف</a>
+                <a href="gallery.html" class="nav-link">معرض الصور والفيديوهات</a>
+                <a href="join.html" class="nav-link">انضم إلينا</a>
+                <a href="evaluation.html" class="nav-link active">تقييم النادي</a>
+            </nav>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="فتح القائمة" aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="evaluation section" id="evaluation">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">رأيكم يهمنا</span>
+                    <h2 class="section-title">تقييم نادي MCC</h2>
+
+                    <p class="section-description">
+                        شاركنا تجربتك وانطباعك عن نادي الإعلام والاتصال،
+                        وساعدنا على التطور وتقديم الأفضل.
+                    </p>
+                </div>
+
+                <form id="evaluation-form" class="join-form">
+
+                    <!-- الاسم -->
+                    <div class="form-group">
+                        <label for="evaluator-name">الاسم واللقب</label>
+                        <input
+                            type="text"
+                            id="evaluator-name"
+                            name="name"
+                            placeholder="أدخل اسمك"
+                            required>
+                    </div>
+
+                    <!-- صفة صاحب التقييم -->
+                    <div class="form-group">
+                        <label for="role">صفتك</label>
+                        <select id="role" name="role" required>
+                            <option value="">اختر صفتك</option>
+                            <option value="عضو في النادي">عضو في النادي</option>
+                            <option value="طالب">طالب</option>
+                            <option value="أستاذ">أستاذ</option>
+                            <option value="زائر">زائر</option>
+                            <option value="أخرى">أخرى</option>
+                        </select>
+                    </div>
+
+                    <!-- التقييم -->
+                    <div class="form-group">
+                        <label for="rating">
+                            كيف تقيّم تجربتك مع نادي MCC؟
+                        </label>
+
+                        <select id="rating" name="rating" required>
+                            <option value="">اختر تقييمك</option>
+                            <option value="5">ممتاز ⭐⭐⭐⭐⭐</option>
+                            <option value="4">جيد جداً ⭐⭐⭐⭐</option>
+                            <option value="3">جيد ⭐⭐⭐</option>
+                            <option value="2">متوسط ⭐⭐</option>
+                            <option value="1">ضعيف ⭐</option>
+                        </select>
+                    </div>
+
+                    <!-- الرأي العام -->
+                    <div class="form-group">
+                        <label for="opinion">
+                            ما رأيك في نادي الإعلام والاتصال MCC؟
+                        </label>
+
+                        <textarea
+                            id="opinion"
+                            name="opinion"
+                            rows="4"
+                            placeholder="شاركنا رأيك حول النادي..."
+                            required></textarea>
+                    </div>
+
+                    <!-- الأنشطة -->
+                    <div class="form-group">
+                        <label for="activities">
+                            ما رأيك في أنشطة وفعاليات النادي؟
+                        </label>
+
+                        <textarea
+                            id="activities"
+                            name="activities"
+                            rows="4"
+                            placeholder="ما الذي أعجبك في الأنشطة؟"
+                            required></textarea>
+                    </div>
+
+                    <!-- نقاط القوة -->
+                    <div class="form-group">
+                        <label for="strengths">
+                            ما أكثر شيء أعجبك في النادي؟
+                        </label>
+
+                        <textarea
+                            id="strengths"
+                            name="strengths"
+                            rows="4"
+                            placeholder="اذكر الأشياء التي تميز النادي..."
+                            required></textarea>
+                    </div>
+
+                    <!-- التحسينات -->
+                    <div class="form-group">
+                        <label for="improvements">
+                            ما اقتراحاتك لتطوير النادي وتحسين أدائه؟
+                        </label>
+
+                        <textarea
+                            id="improvements"
+                            name="improvements"
+                            rows="4"
+                            placeholder="نرحب بجميع اقتراحاتك..."
+                            required></textarea>
+                    </div>
+
+                    <!-- الأنشطة المستقبلية -->
+                    <div class="form-group">
+                        <label for="future_activities">
+                            ما الأنشطة أو الفعاليات التي تقترح تنظيمها مستقبلاً؟
+                        </label>
+
+                        <textarea
+                            id="future_activities"
+                            name="future_activities"
+                            rows="4"
+                            placeholder="شاركنا أفكارك ومقترحاتك..."
+                            required></textarea>
+                    </div>
+
+                    <!-- رسالة -->
+                    <div class="form-group">
+                        <label for="message">
+                            هل لديك رسالة أو كلمة تحب توجيهها لأعضاء النادي؟
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="رسالتك لنا..."></textarea>
+                    </div>
+
+                    <!-- إرسال -->
+                    <button
+                        type="submit"
+                        id="evaluation-submit"
+                        class="button primary-button">
+                        إرسال التقييم ✦
+                    </button>
+
+                    <p
+                        id="evaluation-message"
+                        class="join-message"
+                        role="status"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <img src="../images/logo.webp" alt="شعار النادي">
+
+                <div>
+                    <h3>نادي الإعلام والاتصال MCC</h3>
+                    <p>جامعة نور البشير – البيض</p>
+                </div>
+            </div>
+
+            <p class="footer-slogan">
+                Create . Connect . Inspire
+            </p>
+
+            <p class="copyright">
+                جميع الحقوق محفوظة © MCC
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>معرض الصور والفيديوهات | MCC</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .gallery-page {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .gallery-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .gallery-heading h1 {
+            margin-bottom: 12px;
+        }
+
+        .gallery-heading p {
+            opacity: 0.8;
+            line-height: 1.8;
+        }
+
+        .gallery-section {
+            margin-bottom: 65px;
+        }
+
+        .gallery-section h2 {
+            margin-bottom: 25px;
+            padding-right: 12px;
+            border-right: 4px solid #bd8cff;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+        }
+
+        .gallery-item {
+            height: 230px;
+            overflow: hidden;
+            border-radius: 16px;
+            background: rgba(255,255,255,0.06);
+            cursor: pointer;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.07);
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 22px;
+        }
+
+        .video-item {
+            padding: 12px;
+            border-radius: 16px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .video-item video {
+            width: 100%;
+            display: block;
+            border-radius: 12px;
+            background: #000;
+        }
+
+        .video-item p {
+            margin: 12px 5px 5px;
+            text-align: center;
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(0,0,0,0.92);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox img {
+            max-width: 95%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            left: 25px;
+            color: white;
+            background: none;
+            border: none;
+            font-size: 38px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+            .gallery-item {
+                height: 190px;
+            }
+
+            .gallery-page {
+                padding: 40px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- رأس الصفحة -->
+    <header class="main-header">
+        <a href="../index.html" class="logo">
+            <img src="../images/logo.webp" alt="شعار MCC">
+            <span>MCC</span>
+        </a>
+
+        <nav>
+            <a href="../index.html">الرئيسية</a>
+            <a href="events.html">الفعاليات</a>
+            <a href="team.html">الفريق</a>
+            <a href="honorary-professor.html">الأستاذ المشرف</a>
+            <a href="gallery.html">المعرض</a>
+            <a href="join.html">انضم إلينا</a>
+        </nav>
+    </header>
+
+    <main class="gallery-page">
+
+        <div class="gallery-heading">
+            <h1>معرض الصور والفيديوهات</h1>
+            <p>
+                لحظات وذكريات توثق أنشطة وفعاليات نادي الإعلام والاتصال MCC،
+                وتجمع أجمل محطات تجربتنا الجامعية.
+            </p>
+        </div>
+
+        <!-- معرض الصور -->
+        <section class="gallery-section">
+
+            <h2>معرض الصور</h2>
+
+            <div class="gallery-grid" id="photo-gallery">
+
+                <div class="gallery-item"><img src="../images/gallery-01.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-02.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-03.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-04.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-05.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-06.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-07.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-08.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-09.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-10.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-11.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-12.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-13.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-14.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-15.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-16.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-17.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-18.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-19.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-20.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-21.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-22.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-23.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-24.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-25.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-26.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-27.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-28.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-29.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-30.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-31.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-32.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-33.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+                <div class="gallery-item"><img src="../images/gallery-34.jpg" alt="صورة من أنشطة النادي" loading="lazy"></div>
+
+            </div>
+        </section>
+
+        <!-- معرض الفيديوهات -->
+        <section class="gallery-section">
+
+            <h2>معرض الفيديوهات</h2>
+
+            <div class="video-grid">
+
+                <div class="video-item">
+                    <video controls preload="metadata">
+                        <source src="../videos/video-1.mp4" type="video/mp4">
+                    </video>
+                    <p>فيديو من أنشطة النادي</p>
+                </div>
+
+                <div class="video-item">
+                    <video controls preload="metadata">
+                        <source src="../videos/video-2.mp4" type="video/mp4">
+                    </video>
+                    <p>فيديو من أنشطة النادي</p>
+                </div>
+
+                <div class="video-item">
+                    <video controls preload="metadata">
+                        <source src="../videos/video-3.mp4" type="video/mp4">
+                    </video>
+                    <p>فيديو من أنشطة النادي</p>
+                </div>
+
+                <div class="video-item">
+                    <video controls preload="metadata">
+                        <source src="../videos/video-4.mp4" type="video/mp4">
+                    </video>
+                    <p>فيديو من أنشطة النادي</p>
+                </div>
+
+                <div class="video-item">
+                    <video controls preload="metadata">
+                        <source src="../videos/video-5.mp4" type="video/mp4">
+                    </video>
+                    <p>فيديو من أنشطة النادي</p>
+                </div>
+
+                <div class="video-item">
+                    <video controls preload="metadata">
+                        <source src="../videos/video-6.mp4" type="video/mp4">
+                    </video>
+                    <p>فيديو من أنشطة النادي</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- عرض الصورة عند الضغط عليها -->
+    <div class="lightbox" id="image-lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="إغلاق">×</button>
+        <img src="" alt="عرض الصورة" id="lightbox-image">
+    </div>
+
+    <footer>
+        <p>© MCC - Media & Communication Club</p>
+    </footer>
+
+    <script>
+        const galleryImages = document.querySelectorAll(".gallery-item img");
+        const lightbox = document.getElementById("image-lightbox");
+        const lightboxImage = document.getElementById("lightbox-image");
+        const closeButton = document.getElementById("lightbox-close");
+
+        galleryImages.forEach(function(image) {
+            image.addEventListener("click", function() {
+                lightboxImage.src = image.src;
+                lightbox.classList.add("active");
+            });
+        });
+
+        closeButton.addEventListener("click", function() {
+            lightbox.classList.remove("active");
+            lightboxImage.src = "";
+        });
+
+        lightbox.addEventListener("click", function(event) {
+            if (event.target === lightbox) {
+                lightbox.classList.remove("active");
+                lightboxImage.src = "";
+            }
+        });
+
+        document.addEventListener("keydown", function(event) {
+            if (event.key === "Escape") {
+                lightbox.classList.remove("active");
+                lightboxImage.src = "";
+            }
+        });
+    </script>
+
+</body>
+</html>

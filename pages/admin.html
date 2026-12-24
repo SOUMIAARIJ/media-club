@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوحة إدارة MCC</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+body {
+    background: #100d20;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    padding: 25px;
+}
+.admin-container {
+    max-width: 1100px;
+    margin: 40px auto;
+}
+.panel {
+    background: #1c1730;
+    border: 1px solid #44365e;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+h1,h2 { color: #e5a5ed; }
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 9px;
+    border: 1px solid #65517d;
+    background: #100d20;
+    color: white;
+    box-sizing: border-box;
+}
+button {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 9px;
+    cursor: pointer;
+    background: #bd79d5;
+    color: white;
+    font-weight: bold;
+    margin: 8px 0;
+}
+.logout { background: #8d426b; }
+.record {
+    background: #29213e;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 14px 0;
+    overflow-wrap: anywhere;
+}
+.record p { line-height: 1.8; }
+.record strong { color: #e5a5ed; }
+.message { color: #f2a0a0; }
+#dashboard { display: none; }
+.tabs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+</style>
+</head>
+
+<body>
+<main class="admin-container">
+
+<section id="login-panel" class="panel">
+    <h1>لوحة إدارة MCC</h1>
+    <p>يرجى تسجيل الدخول بحساب المسؤول.</p>
+
+    <form id="login-form">
+        <input
+            type="email"
+            id="admin-email"
+            placeholder="البريد الإلكتروني"
+            required
+        >
+
+        <input
+            type="password"
+            id="admin-password"
+            placeholder="كلمة المرور"
+            required
+        >
+
+        <button type="submit" id="login-button">
+            تسجيل الدخول
+        </button>
+    </form>
+
+    <p id="login-message" class="message"></p>
+</section>
+
+<section id="dashboard">
+    <div class="panel">
+        <h1>مرحباً بك في إدارة MCC ✦</h1>
+        <p>من هنا يمكنك الاطلاع على طلبات الانضمام وتقييمات النادي.</p>
+        <button onclick="loadData()">تحديث البيانات</button>
+        <button class="logout" id="logout-button">تسجيل الخروج</button>
+        <p id="dashboard-message"></p>
+    </div>
+
+    <div class="panel">
+        <h2>طلبات الانضمام</h2>
+        <div id="applications-list">جارٍ التحميل...</div>
+    </div>
+
+    <div class="panel">
+        <h2>تقييمات النادي</h2>
+        <div id="evaluations-list">جارٍ التحميل...</div>
+    </div>
+</section>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL =
+"https://vxabvfrdajpyoyyufgjo.supabase.co";
+
+const SUPABASE_KEY =
+"sb_publishable_OIjBskXxjMDmyIyW0Tkyaw_yAReiiyd";
+
+const client = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_KEY
+);
+
+const loginPanel = document.getElementById("login-panel");
+const dashboard = document.getElementById("dashboard");
+const loginMessage = document.getElementById("login-message");
+
+document.getElementById("login-form").addEventListener(
+"submit", async function(event) {
+    event.preventDefault();
+
+    const button = document.getElementById("login-button");
+    button.disabled = true;
+    loginMessage.textContent = "جارٍ تسجيل الدخول...";
+
+    const email = document.getElementById("admin-email").value.trim();
+    const password = document.getElementById("admin-password").value;
+
+    const { error } = await client.auth.signInWithPassword({
+        email,
+        password
+    });
+
+    button.disabled = false;
+
+    if (error) {
+        loginMessage.textContent =
+        "تعذر تسجيل الدخول. تحققي من البريد وكلمة المرور.";
+        return;
+    }
+
+    await showDashboard();
+});
+
+async function showDashboard() {
+    loginPanel.style.display = "none";
+    dashboard.style.display = "block";
+    await loadData();
+}
+
+document.getElementById("logout-button").addEventListener(
+"click", async function() {
+    await client.auth.signOut();
+    dashboard.style.display = "none";
+    loginPanel.style.display = "block";
+    document.getElementById("login-form").reset();
+    loginMessage.textContent = "تم تسجيل الخروج.";
+});
+
+const labels = {
+    first_name: "الاسم",
+    last_name: "اللقب",
+    age: "العمر",
+    specialty: "التخصص",
+    study_level: "المستوى الدراسي",
+    phone: "الهاتف",
+    email: "البريد الإلكتروني",
+    media_field: "الفرع المختار",
+    experience: "الخبرة",
+    motivation: "الدافع",
+    contribution: "المساهمة",
+    creative_idea: "الفكرة الإبداعية",
+    teamwork: "العمل الجماعي",
+    commitment: "الالتزام",
+    why_choose_me: "لماذا نختارك؟",
+    skills: "المهارات",
+    name: "الاسم",
+    evaluator_role: "صفة المقيّم",
+    rating: "التقييم",
+    opinion: "الرأي",
+    activities: "الأنشطة",
+    strengths: "نقاط القوة",
+    improvements: "التحسينات",
+    future_activities: "الأنشطة المستقبلية",
+    message: "رسالة إضافية"
+};
+
+function createRecord(item) {
+    const card = document.createElement("article");
+    card.className = "record";
+
+    Object.entries(item).forEach(([key, value]) => {
+        if (value === null || value === undefined || key === "id") return;
+
+        const p = document.createElement("p");
+        const strong = document.createElement("strong");
+
+        strong.textContent = (labels[key] || key) + ": ";
+        p.appendChild(strong);
+        p.appendChild(document.createTextNode(String(value)));
+
+        card.appendChild(p);
+    });
+
+    return card;
+}
+
+async function loadData() {
+    const message = document.getElementById("dashboard-message");
+    const applicationsList = document.getElementById("applications-list");
+    const evaluationsList = document.getElementById("evaluations-list");
+
+    message.textContent = "جارٍ تحميل البيانات...";
+
+    const { data: applications, error: appError } =
+        await client.from("join_requests").select("*");
+
+    const { data: evaluations, error: evalError } =
+        await client.from("mcc_evaluations").select("*");
+
+    applicationsList.replaceChildren();
+    evaluationsList.replaceChildren();
+
+    if (appError || evalError) {
+        message.textContent =
+        "حدث خطأ في قراءة البيانات: " +
+        (appError?.message || evalError?.message);
+        return;
+    }
+
+    if (!applications.length) {
+        applicationsList.textContent = "لا توجد طلبات انضمام حالياً.";
+    } else {
+        applications.forEach(item => {
+            applicationsList.appendChild(createRecord(item));
+        });
+    }
+
+    if (!evaluations.length) {
+        evaluationsList.textContent = "لا توجد تقييمات حالياً.";
+    } else {
+        evaluations.forEach(item => {
+            evaluationsList.appendChild(createRecord(item));
+        });
+    }
+
+    message.textContent =
+        `عدد الطلبات: ${applications.length} | عدد التقييمات: ${evaluations.length}`;
+}
+
+async function checkSession() {
+    const { data } = await client.auth.getSession();
+
+    if (data.session) {
+        await showDashboard();
+    }
+}
+
+checkSession();
+</script>
+
+</body>
+</html>

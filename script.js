@@ -1,4 +1,8 @@
 
+/* =====================================
+   MCC - MEMBERS
+===================================== */
+
 const members = [
     {
         id: 1,
@@ -6,7 +10,7 @@ const members = [
         position: "نائبة رئيسة النادي",
         specialty: "أدب عربي - لسانيات الخطاب",
         branch: "التنشيط والتقديم",
-        image: "images/members/marwa.webp",
+        image: "marwa.webp",
         skills: [],
         achievements: [
             {
@@ -74,7 +78,7 @@ const members = [
         position: "رئيسة النادي",
         specialty: "اتصال وعلاقات عامة",
         branch: "التصوير والمونتاج",
-        image: "images/members/sabah.jpg",
+        image: "sabah.jpg",
         skills: []
     },
     {
@@ -82,15 +86,15 @@ const members = [
         name: "Hassani Soumia",
         specialty: "informatique",
         branch: "التنشيط والتقديم",
-        image: "images/members/soumia.jpg",
-        skills: [" Programmation"]
+        image: "soumia.jpg",
+        skills: ["Programmation"]
     },
     {
         id: 4,
         name: "Meghazi Aya Nessrin",
         specialty: "STAPS",
         branch: "التنشيط",
-        image: "images/members/aya.jpg",
+        image: "aya.jpg",
         skills: []
     },
     {
@@ -98,7 +102,7 @@ const members = [
         name: "Bernou Douaa",
         specialty: "Management des Systèmes d’Information de Santé",
         branch: "التصوير والمونتاج",
-        image: "images/members/douaa.jpg",
+        image: "douaa.jpg",
         skills: []
     },
     {
@@ -106,15 +110,19 @@ const members = [
         name: "MAZOUZI ALI",
         specialty: "STAPS",
         branch: "التصوير والمونتاج",
-        image: "images/members/ali.jpg",
-        skills: ["​التنسيق المكتبي (Microsoft Word): كتابة وتنسيق البحوث الأكاديمية، التقارير، ومذكرات التخرج","لعروض التقديمية (Microsoft PowerPoint): إعداد وتصميم عروض تقديمية منظمة وجذابة للمناقشات والمشاريع","لتصميم الجرافيكي (Canva): تصميم المنشورات الرقمية، كروت الدعوة، والملصقات بأسلوب احترافي"]
+        image: "ali.jpg",
+        skills: [
+            "التنسيق المكتبي (Microsoft Word): كتابة وتنسيق البحوث الأكاديمية، التقارير، ومذكرات التخرج",
+            "العروض التقديمية (Microsoft PowerPoint): إعداد وتصميم عروض تقديمية منظمة وجذابة للمناقشات والمشاريع",
+            "التصميم الجرافيكي (Canva): تصميم المنشورات الرقمية، كروت الدعوة، والملصقات بأسلوب احترافي"
+        ]
     },
     {
         id: 7,
         name: "Belhadj Mohamed Rayen",
         specialty: "Management des Systèmes d’Information de Santé",
         branch: "التصوير والمونتاج",
-        image: "images/members/rayen.jpg",
+        image: "rayen.jpg",
         skills: []
     },
     {
@@ -122,7 +130,7 @@ const members = [
         name: "Safri Aymen",
         specialty: "Management des Systèmes d’Information de Santé",
         branch: "التنشيط",
-        image: "images/members/aymen.jpg",
+        image: "aymen.jpg",
         skills: []
     },
     {
@@ -130,15 +138,15 @@ const members = [
         name: "Belfar Yahia",
         specialty: "Sociologie de la Communication",
         branch: "التصوير والمونتاج",
-        image: "images/members/yahia.jpg",
+        image: "yahia.jpg",
         skills: []
     },
     {
         id: 10,
         name: "Leila Ben Zaher",
-        specialty: "English ",
+        specialty: "English",
         branch: "الإلقاء والتنشيط",
-        image: "images/members/leila.jpg",
+        image: "leila.jpg",
         skills: []
     },
     {
@@ -146,73 +154,106 @@ const members = [
         name: "Touinekh Miyada",
         specialty: "English",
         branch: "التقديم والتنشيط",
-        image: "images/members/miyada.jpg",
+        image: "miyada.jpg",
         skills: []
     },
-   {
+    {
         id: 12,
-        name: "Karima Zouati ",
+        name: "Karima Zouati",
         specialty: "English",
         branch: "التصوير والمونتاج",
-        image: "images/members/Zouati.jpg",
+        image: "Zouati.jpg",
         skills: []
-    }, 
+    },
     {
         id: 13,
-        name: "Boudia Hiba  ",
+        name: "Boudia Hiba",
         specialty: "English",
         branch: "التقديم والتنشيط",
-        image: "images/members/Hiba.jpg",
-        skills: ["تلاوة القران","الإلقاء والخطابة","الانشاد"]
-    } ,
+        image: "Hiba.jpg",
+        skills: ["تلاوة القرآن", "الإلقاء والخطابة", "الإنشاد"]
+    },
     {
         id: 14,
-        name: "Nouri chahd malek  ",
+        name: "Nouri chahd malek",
         specialty: "English",
         branch: "التصوير والمونتاج",
-        image: "images/members/chahd.jpg",
-        skills: ["Drawing  ","Playing the Guitar"]
+        image: "chahd.jpg",
+        skills: ["Drawing", "Playing the Guitar"]
     },
     {
         id: 15,
-        name: "hanane beanserhane  ",
+        name: "hanane beanserhane",
         specialty: "Management des Systèmes d’Information de Santé",
         branch: "التصوير والمونتاج",
-        image: "images/members/hanane.jpg",
+        image: "hanane.jpg",
         skills: []
-    } ,
+    },
     {
         id: 16,
-        name: "Kechout kheireddine   ",
-        specialty: "Clinical psychology ",
+        name: "Kechout kheireddine",
+        specialty: "Clinical psychology",
         branch: "التصوير والتنظيم",
-        image: "images/members/Kechout.jpg",
+        image: "Kechout.jpg",
         skills: []
     },
     {
         id: 17,
-        name: "Mohamed Djedid  ",
-        specialty: "STAPS ",
-        branch: "التصوير والمونتاج ",
-        image: "images/members/Djedid.jpg",
+        name: "Mohamed Djedid",
+        specialty: "STAPS",
+        branch: "التصوير والمونتاج",
+        image: "Djedid.jpg",
         skills: []
     },
     {
         id: 18,
-        name: "Bouafia nour  ",
-        specialty: "ENGLISH ",
-        branch: "التصوير والمونتاج ",
-        image: "images/members/nour.jpg",
+        name: "Bouafia nour",
+        specialty: "ENGLISH",
+        branch: "التصوير والمونتاج",
+        image: "nour.jpg",
         skills: []
-    }  
+    }
 ];
-    
 
-const emptyMembers = Array.from({ length: 17 }, (_, index) => ({
-    id: index + 11,
+// 18 عضواً + بطاقتان فارغتان = 20 بطاقة
+const emptyMembers = Array.from({ length: 2 }, (_, index) => ({
+    id: members.length + index + 1,
     empty: true
 }));
-    
+
+/* =====================================
+   MEMBERS - IMAGE PATHS
+===================================== */
+
+function getMemberImagePath(filename) {
+    return `/images/members/${filename}`;
+}
+
+function createMemberAvatar(member, targetClass = "member-avatar") {
+    const avatar = document.createElement("div");
+    avatar.className = targetClass;
+
+    if (member.image) {
+        const image = document.createElement("img");
+        image.src = getMemberImagePath(member.image);
+        image.alt = member.name;
+
+        image.onerror = () => {
+            avatar.innerHTML = "";
+            avatar.textContent = member.name.charAt(0).toUpperCase();
+        };
+
+        avatar.appendChild(image);
+    } else {
+        avatar.textContent = member.name.charAt(0).toUpperCase();
+    }
+
+    return avatar;
+}
+
+/* =====================================
+   MEMBERS - MODAL
+===================================== */
 
 const teamGrid = document.getElementById("team-grid");
 const memberModal = document.getElementById("member-modal");
@@ -228,28 +269,6 @@ const modalSkills = document.getElementById("modal-skills");
 const modalAchievements = document.getElementById("modal-achievements");
 const modalAchievementsList = document.getElementById("modal-achievements-list");
 const modalExperienceAreas = document.getElementById("modal-experience-areas");
-
-function createMemberAvatar(member, targetClass = "member-avatar") {
-    const avatar = document.createElement("div");
-    avatar.className = targetClass;
-
-    if (member.image) {
-        const image = document.createElement("img");
-        image.src = member.image;
-        image.alt = member.name;
-
-        image.onerror = () => {
-            avatar.innerHTML = "";
-            avatar.textContent = member.name.charAt(0).toUpperCase();
-        };
-
-        avatar.appendChild(image);
-    } else {
-        avatar.textContent = member.name.charAt(0).toUpperCase();
-    }
-
-    return avatar;
-}
 
 function displayMembers() {
     if (!teamGrid) return;
@@ -287,6 +306,7 @@ function displayMembers() {
         card.appendChild(view);
 
         card.addEventListener("click", () => openMemberModal(member));
+
         card.addEventListener("keydown", event => {
             if (event.key === "Enter" || event.key === " ") {
                 event.preventDefault();
@@ -312,74 +332,81 @@ function displayMembers() {
 function openMemberModal(member) {
     if (!memberModal) return;
 
-    modalAvatar.innerHTML = "";
+    if (modalAvatar) {
+        modalAvatar.innerHTML = "";
 
-    if (member.image) {
-        const image = document.createElement("img");
-        image.src = member.image;
-        image.alt = member.name;
+        if (member.image) {
+            const image = document.createElement("img");
+            image.src = getMemberImagePath(member.image);
+            image.alt = member.name;
 
-        image.onerror = () => {
-            modalAvatar.innerHTML = "";
+            image.onerror = () => {
+                modalAvatar.innerHTML = "";
+                modalAvatar.textContent = member.name.charAt(0).toUpperCase();
+            };
+
+            modalAvatar.appendChild(image);
+        } else {
             modalAvatar.textContent = member.name.charAt(0).toUpperCase();
-        };
-
-        modalAvatar.appendChild(image);
-    } else {
-        modalAvatar.textContent = member.name.charAt(0).toUpperCase();
+        }
     }
 
-    modalName.textContent = member.name;
+    if (modalName) modalName.textContent = member.name;
+    if (modalPosition) modalPosition.textContent = member.position || "عضو بالنادي";
+    if (modalSpecialty) modalSpecialty.textContent = `التخصص: ${member.specialty || "غير محدد"}`;
+    if (modalBranch) modalBranch.textContent = `الفرع: ${member.branch || "غير محدد"}`;
 
-    modalPosition.textContent = member.position || "عضو بالنادي";
-    modalSpecialty.textContent = `التخصص: ${member.specialty || "غير محدد"}`;
-    modalBranch.textContent = `الفرع: ${member.branch || "غير محدد"}`;
+    if (modalSkills) {
+        modalSkills.innerHTML = "";
 
-    modalSkills.innerHTML = "";
-
-    if (member.skills && member.skills.length) {
-        member.skills.forEach(skill => {
-            const item = document.createElement("li");
-            item.className = "skill-tag";
-            item.textContent = skill;
-            modalSkills.appendChild(item);
-        });
-    } else {
-        const item = document.createElement("li");
-        item.className = "empty-skills";
-        item.textContent = "لم تتم إضافة المهارات بعد";
-        modalSkills.appendChild(item);
-    }
-
-    modalAchievementsList.innerHTML = "";
-
-    if (member.achievements && member.achievements.length) {
-        modalAchievements.style.display = "block";
-
-        member.achievements.forEach(section => {
-            const sectionDiv = document.createElement("div");
-            sectionDiv.className = "achievement-section";
-
-            const title = document.createElement("h4");
-            title.textContent = section.title;
-
-            const list = document.createElement("ul");
-
-            section.items.forEach(text => {
+        if (member.skills && member.skills.length) {
+            member.skills.forEach(skill => {
                 const item = document.createElement("li");
-                item.textContent = text;
-                list.appendChild(item);
+                item.className = "skill-tag";
+                item.textContent = skill;
+                modalSkills.appendChild(item);
+            });
+        } else {
+            const item = document.createElement("li");
+            item.className = "empty-skills";
+            item.textContent = "لم تتم إضافة المهارات بعد";
+            modalSkills.appendChild(item);
+        }
+    }
+
+    if (modalAchievementsList) {
+        modalAchievementsList.innerHTML = "";
+
+        if (member.achievements && member.achievements.length) {
+            if (modalAchievements) modalAchievements.style.display = "block";
+
+            member.achievements.forEach(section => {
+                const sectionDiv = document.createElement("div");
+                sectionDiv.className = "achievement-section";
+
+                const title = document.createElement("h4");
+                title.textContent = section.title;
+
+                const list = document.createElement("ul");
+
+                section.items.forEach(itemText => {
+                    const item = document.createElement("li");
+                    item.textContent = itemText;
+                    list.appendChild(item);
+                });
+
+                sectionDiv.appendChild(title);
+                sectionDiv.appendChild(list);
+                modalAchievementsList.appendChild(sectionDiv);
             });
 
-            sectionDiv.appendChild(title);
-            sectionDiv.appendChild(list);
-            modalAchievementsList.appendChild(sectionDiv);
-        });
-
-        modalExperienceAreas.textContent = member.experienceAreas || "";
-    } else {
-        modalAchievements.style.display = "none";
-        modalExperienceAreas.textContent = "";
+            if (modalExperienceAreas) {
+                modalExperienceAreas.textContent = member.experienceAreas || "";
+            }
+        } else {
+            if (modalAchievements) modalAchievements.style.display = "none";
+            if (modalExperienceAreas) modalExperienceAreas.textContent = "";
+        }
     }
 
     memberModal.classList.add("show");
@@ -403,11 +430,10 @@ if (memberModal) {
     });
 }
 
-document.addEventListener("keydown", event => {
-    if (event.key === "Escape") closeMemberModal();
-});
+/* =====================================
+   NAVIGATION
+===================================== */
 
-// القائمة الرئيسية
 const menuToggle = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
 
@@ -425,7 +451,6 @@ document.querySelectorAll(".nav-link").forEach(link => {
     });
 });
 
-// تأثير التمرير
 const header = document.querySelector("header");
 
 window.addEventListener("scroll", () => {
@@ -434,33 +459,49 @@ window.addEventListener("scroll", () => {
     }
 });
 
-document.addEventListener("DOMContentLoaded", displayMembers);
-
 /* =====================================
-   MCC - SUPABASE JOIN FORM
+   SUPABASE CONFIGURATION
 ===================================== */
 
 const SUPABASE_URL = "https://vxabvfrdajpyoyyufgjo.supabase.co";
-
 const SUPABASE_KEY = "sb_publishable_OIjBskXxjMDmyIyW0Tkyaw_yAReiiyd";
 
 const supabaseClient = window.supabase?.createClient
-    ? window.supabase.createClient(
-        SUPABASE_URL,
-        SUPABASE_KEY
-    )
+    ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY)
     : null;
+
+function getFormValue(formData, name) {
+    const value = formData.get(name);
+    return value == null ? "" : String(value).trim();
+}
+
+function showMessage(element, message, color) {
+    if (!element) return;
+
+    element.textContent = message;
+    element.style.color = color;
+}
+
+/* =====================================
+   JOIN FORM
+===================================== */
 
 const joinForm = document.getElementById("join-form");
 const joinMessage = document.getElementById("join-message");
 const joinSubmit = document.getElementById("join-submit");
 
 if (joinForm) {
-    joinForm.addEventListener("submit", async function (event) {
+    joinForm.addEventListener("submit", async event => {
         event.preventDefault();
 
-        joinMessage.textContent = "";
-        joinMessage.style.color = "";
+        if (!supabaseClient) {
+            showMessage(joinMessage, "تعذر الاتصال بالخدمة. يرجى تحديث الصفحة والمحاولة مجدداً.", "#F2A0A0");
+            return;
+        }
+
+        if (!joinSubmit || !joinMessage) return;
+
+        showMessage(joinMessage, "", "");
 
         joinSubmit.disabled = true;
         joinSubmit.textContent = "جارٍ إرسال طلبك...";
@@ -468,65 +509,64 @@ if (joinForm) {
         const formData = new FormData(joinForm);
 
         const application = {
-            first_name: formData.get("first_name").trim(),
-            last_name: formData.get("last_name").trim(),
-            age: Number(formData.get("age")),
-            specialty: formData.get("specialty").trim(),
-            study_level: formData.get("study_level").trim(),
-            phone: formData.get("phone").trim(),
-            email: formData.get("email").trim(),
-            media_field: formData.get("media_field"),
-            experience: formData.get("experience").trim(),
-            motivation: formData.get("motivation").trim(),
-            contribution: formData.get("contribution").trim(),
-            creative_idea: formData.get("creative_idea").trim(),
-            teamwork: formData.get("teamwork").trim(),
-            commitment: formData.get("commitment"),
-            why_choose_me: formData.get("why_choose_me").trim(),
-            skills: formData.get("skills").trim()
+            first_name: getFormValue(formData, "first_name"),
+            last_name: getFormValue(formData, "last_name"),
+            age: Number(getFormValue(formData, "age")),
+            specialty: getFormValue(formData, "specialty"),
+            study_level: getFormValue(formData, "study_level"),
+            phone: getFormValue(formData, "phone"),
+            email: getFormValue(formData, "email"),
+            media_field: getFormValue(formData, "media_field"),
+            experience: getFormValue(formData, "experience"),
+            motivation: getFormValue(formData, "motivation"),
+            contribution: getFormValue(formData, "contribution"),
+            creative_idea: getFormValue(formData, "creative_idea"),
+            teamwork: getFormValue(formData, "teamwork"),
+            commitment: getFormValue(formData, "commitment"),
+            why_choose_me: getFormValue(formData, "why_choose_me"),
+            skills: getFormValue(formData, "skills")
         };
 
         try {
-            
-const { error } = await supabaseClient
-    .from("join_requests")
-    .insert([application]);
+            const { error } = await supabaseClient
+                .from("join_requests")
+                .insert([application]);
 
+            if (error) throw error;
 
-            if (error) {
-                throw error;
+            const { error: emailError } = await supabaseClient.functions.invoke(
+                "send-application-email",
+                {
+                    body: { application }
+                }
+            );
+
+            if (emailError) {
+                console.error("Email error:", emailError);
+
+                showMessage(
+                    joinMessage,
+                    "تم حفظ طلبك بنجاح، لكن تعذر إرسال إشعار البريد.",
+                    "#F2A0A0"
+                );
+            } else {
+                showMessage(
+                    joinMessage,
+                    "تم إرسال طلبك بنجاح! شكراً لاهتمامك بالانضمام إلى عائلتنا الإعلامية 💙",
+                    "#9BD6B0"
+                );
             }
-const { error: emailError } = await supabaseClient.functions.invoke(
-    "send-application-email",
-    {
-        body: { application }
-    }
-);
-
-if (emailError) {
-    console.error("Email error:", emailError);
-
-    joinMessage.textContent =
-        "تم حفظ طلبك بنجاح، لكن تعذر إرسال إشعار البريد.";
-
-    joinMessage.style.color = "#F2A0A0";
-    joinForm.reset();
-    return;
-}
-            joinMessage.textContent =
-                "تم إرسال طلبك بنجاح! شكراً لاهتمامك بالانضمام إلى عائلتنا الإعلامية 💙";
-
-            joinMessage.style.color = "#9BD6B0";
 
             joinForm.reset();
 
         } catch (error) {
-            console.error("Supabase error:", error);
+            console.error("Join form error:", error);
 
-            joinMessage.textContent =
-                "تعذر إرسال الطلب. يرجى المحاولة مرة أخرى أو التأكد من الاتصال بالإنترنت.";
-
-            joinMessage.style.color = "#F2A0A0";
+            showMessage(
+                joinMessage,
+                "تعذر إرسال الطلب. يرجى المحاولة مرة أخرى أو التأكد من الاتصال بالإنترنت.",
+                "#F2A0A0"
+            );
 
         } finally {
             joinSubmit.disabled = false;
@@ -536,31 +576,28 @@ if (emailError) {
 }
 
 /* =====================================
-   MCC - GALLERY IMAGE LIGHTBOX
+   GALLERY LIGHTBOX
 ===================================== */
 
-document.addEventListener("click", function (event) {
+document.addEventListener("click", event => {
+    const lightbox =
+        document.getElementById("imageLightbox") ||
+        document.getElementById("image-lightbox");
 
-    const lightbox = document.getElementById("imageLightbox");
-    const lightboxImage = document.getElementById("lightboxImage");
+    const lightboxImage =
+        document.getElementById("lightboxImage") ||
+        document.getElementById("lightbox-image");
 
     if (!lightbox || !lightboxImage) return;
 
-    // إغلاق عند الضغط على زر X
-    if (event.target.closest(".lightbox-close")) {
+    const closeButton = event.target.closest(".lightbox-close");
+
+    if (closeButton || event.target === lightbox) {
         lightbox.classList.remove("active");
         document.body.style.overflow = "";
         return;
     }
 
-    // إغلاق عند الضغط على الخلفية
-    if (event.target === lightbox) {
-        lightbox.classList.remove("active");
-        document.body.style.overflow = "";
-        return;
-    }
-
-    // فتح الصورة عند الضغط عليها
     const image = event.target.closest(".gallery-grid img");
 
     if (image) {
@@ -572,21 +609,8 @@ document.addEventListener("click", function (event) {
     }
 });
 
-// الإغلاق بزر Escape
-document.addEventListener("keydown", function (event) {
-
-    if (event.key === "Escape") {
-        const lightbox = document.getElementById("imageLightbox");
-
-        if (lightbox) {
-            lightbox.classList.remove("active");
-            document.body.style.overflow = "";
-        }
-    }
-});
-
 /* =====================================
-   MCC - CLUB EVALUATION FORM
+   EVALUATION FORM
 ===================================== */
 
 const evaluationForm = document.getElementById("evaluation-form");
@@ -594,77 +618,104 @@ const evaluationMessage = document.getElementById("evaluation-message");
 const evaluationSubmit = document.getElementById("evaluation-submit");
 
 if (evaluationForm) {
-
-    evaluationForm.addEventListener("submit", async function (event) {
-
+    evaluationForm.addEventListener("submit", async event => {
         event.preventDefault();
 
-        evaluationMessage.textContent = "";
+        if (!supabaseClient) {
+            showMessage(evaluationMessage, "تعذر الاتصال بالخدمة. يرجى تحديث الصفحة والمحاولة مجدداً.", "#F2A0A0");
+            return;
+        }
+
+        if (!evaluationSubmit || !evaluationMessage) return;
+
+        showMessage(evaluationMessage, "", "");
+
         evaluationSubmit.disabled = true;
         evaluationSubmit.textContent = "جارٍ إرسال التقييم...";
 
         const formData = new FormData(evaluationForm);
 
         const evaluation = {
-            name: formData.get("name").trim(),
-            evaluator_role: formData.get("role"),
-            rating: Number(formData.get("rating")),
-            opinion: formData.get("opinion").trim(),
-            activities: formData.get("activities").trim(),
-            strengths: formData.get("strengths").trim(),
-            improvements: formData.get("improvements").trim(),
-            future_activities: formData.get("future_activities").trim(),
-            message: formData.get("message").trim()
+            name: getFormValue(formData, "name"),
+            evaluator_role: getFormValue(formData, "role"),
+            rating: Number(getFormValue(formData, "rating")),
+            opinion: getFormValue(formData, "opinion"),
+            activities: getFormValue(formData, "activities"),
+            strengths: getFormValue(formData, "strengths"),
+            improvements: getFormValue(formData, "improvements"),
+            future_activities: getFormValue(formData, "future_activities"),
+            message: getFormValue(formData, "message")
         };
 
         try {
-
             const { error } = await supabaseClient
-    .from("mcc_evaluations")
-    .insert([evaluation]);
+                .from("mcc_evaluations")
+                .insert([evaluation]);
 
-if (error) throw error;
+            if (error) throw error;
 
-// Send evaluation email
-const { error: emailError } =
-    await supabaseClient.functions.invoke(
-        "send-evaluation-email",
-        {
-            body: { evaluation }
-        }
-    );
+            const { error: emailError } = await supabaseClient.functions.invoke(
+                "send-evaluation-email",
+                {
+                    body: { evaluation }
+                }
+            );
 
-if (emailError) {
-    console.error("Evaluation email error:", emailError);
+            if (emailError) {
+                console.error("Evaluation email error:", emailError);
 
-    evaluationMessage.textContent =
-        "تم حفظ تقييمك، لكن تعذر إرسال إشعار البريد.";
+                showMessage(
+                    evaluationMessage,
+                    "تم حفظ تقييمك، لكن تعذر إرسال إشعار البريد.",
+                    "#F2A0A0"
+                );
+            } else {
+                showMessage(
+                    evaluationMessage,
+                    "شكراً لك! تم إرسال تقييمك بنجاح 💙",
+                    "#9BD6B0"
+                );
+            }
 
-    evaluationMessage.style.color = "#F2A0A0";
-
-} else {
-    evaluationMessage.textContent =
-        "شكراً لك! تم إرسال تقييمك بنجاح 💙";
-
-    evaluationMessage.style.color = "#9BD6B0";
-}
-
-evaluationForm.reset();
+            evaluationForm.reset();
 
         } catch (error) {
-
             console.error("Evaluation error:", error);
 
-            evaluationMessage.textContent =
-                "تعذر إرسال التقييم. يرجى المحاولة مرة أخرى.";
-
-            evaluationMessage.style.color = "#F2A0A0";
+            showMessage(
+                evaluationMessage,
+                "تعذر إرسال التقييم. يرجى المحاولة مرة أخرى.",
+                "#F2A0A0"
+            );
 
         } finally {
-
             evaluationSubmit.disabled = false;
             evaluationSubmit.textContent = "إرسال التقييم ✦";
-
         }
     });
 }
+
+/* =====================================
+   PAGE INITIALIZATION
+===================================== */
+
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", displayMembers);
+} else {
+    displayMembers();
+}
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        closeMemberModal();
+
+        const lightbox =
+            document.getElementById("imageLightbox") ||
+            document.getElementById("image-lightbox");
+
+        if (lightbox) {
+            lightbox.classList.remove("active");
+            document.body.style.overflow = "";
+        }
+    }
+});

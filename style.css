@@ -2766,13 +2766,18 @@ img {
     box-shadow: 0 0 4px rgba(184, 163, 216, 0.25);
     height: 2px;
 }
-
-/* زر انضم إلينا */
-.nav-links a[href$="join.html"] {
-    color: #282238;
+/* رابط الرئيسية عند تفعيل الصفحة */
+.nav-links .nav-link.active[href$="index.html"],
+.nav-links .nav-link.active[href$="index.html"]:hover,
+.nav-links .nav-link.active[href$="index.html"]:active {
+    background: #b8aed2;
+    color: #211b30;
     text-shadow: none;
+    box-shadow: none;
+    font-weight: 800;
 }
 
-.nav-links a[href$="join.html"]::after {
-    box-shadow: none;
+/* إلغاء الخط المضيء أسفل الرئيسية */
+.nav-links .nav-link.active[href$="index.html"]::after {
+    display: none;
 }

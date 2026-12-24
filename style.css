@@ -2752,3 +2752,27 @@ img {
     box-shadow: 0 0 12px rgba(189, 138, 255, 0.7),
                 0 0 24px rgba(189, 138, 255, 0.4);
 }
+/* إضاءة بنفسجية هادئة */
+.nav-links .nav-link:hover,
+.nav-links .nav-link:active,
+.nav-links .nav-link.active {
+    color: #c5aff0;
+    text-shadow: none;
+}
+
+/* الخط أسفل الرابط */
+.nav-links .nav-link::after {
+    background: #b8a3d8;
+    box-shadow: 0 0 4px rgba(184, 163, 216, 0.25);
+    height: 2px;
+}
+
+/* زر انضم إلينا */
+.nav-links a[href$="join.html"] {
+    color: #282238;
+    text-shadow: none;
+}
+
+.nav-links a[href$="join.html"]::after {
+    box-shadow: none;
+}
